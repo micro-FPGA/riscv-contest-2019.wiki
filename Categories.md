@@ -1,5 +1,11 @@
 
-# MCU Open Specification
+| Category             | Prize pool $ | Other prizes | Sponsor(s) |
+|---------------------------|--|--|--|
+| Embedded MCU/Open | | ||
+| Microcode/Open | | ||
+
+
+# Embedded MCU Open Specification
 
 Microcontroller Class design with open specification. There is no fixed specification or detailed requirements, the design should be competing with existing FPGA Soft CPU's used as small micro controllers, like:
 * Xilinx Microblaze MCS
@@ -15,8 +21,11 @@ Requirements
 * must include specification document about the implementation
 
 Notes:
+* It is assumed this is not microcode based design, but microcode is not directly excluded
+* If heavily optimized for (multi) FPGA vendor technology a separate simulator friendly generic code should be provided
 
-# Microcode 
+# Microcode Open Specification
+
 
 # Bit Serial
 
