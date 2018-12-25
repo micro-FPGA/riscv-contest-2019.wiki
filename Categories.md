@@ -1,5 +1,5 @@
 
-# MC Open Specification
+# MCU Open Specification
 
 Microcontroller Class design with open specification. There is no fixed specification or detailed requirements, the design should be competing with existing FPGA Soft CPU's used as small micro controllers, like:
 * Xilinx Microblaze MCS
@@ -16,6 +16,12 @@ Requirements
 
 Notes:
 
+# Microcode 
+
+# Bit Serial
+
+
+ 
 
 
 
