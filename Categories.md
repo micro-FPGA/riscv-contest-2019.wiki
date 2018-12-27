@@ -36,6 +36,8 @@ Notes:
 
 # Bit Serial
 
+# Mini FAQ
+
 
  
 
