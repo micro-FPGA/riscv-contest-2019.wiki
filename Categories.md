@@ -4,6 +4,8 @@
 | Embedded MCU/Open | | ||
 | Microcode/Open | | ||
 
+ 
+
 
 # Embedded MCU Open Specification
 
@@ -14,11 +16,16 @@ Microcontroller Class design with open specification. There is no fixed specific
 * Actel ABC
 
 
-Requirements
+Requirements mandatory
 * must execute object code (ELF) compiled with mainstream RISC-V compiler
+* must include specification document about the implementation
+
+Requirements optional
 * at least one output port with write strobe (like AXI-S TVALID)
 * at least one input port with ready handshake (like AXI-S TREADY)
-* must include specification document about the implementation
+* at least one asynchronous output port (GPIO like) 
+* at least one asynchronous input port (GPIO like) 
+
 
 Notes:
 * It is assumed this is not microcode based design, but microcode is not directly excluded
