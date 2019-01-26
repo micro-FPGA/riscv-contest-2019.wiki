@@ -1,8 +1,9 @@
 
 | Category             | Prize pool $ | Other prizes | Sponsor(s) |
 |---------------------------|--|--|--|
-| Embedded MCU/Open | | ||
-| Microcode/Open | | ||
+| Embedded MCU/Open | | | |
+| Microcode/Open | | | |
+| Bit Serial | | | |
 
  
 
@@ -35,6 +36,7 @@ Notes:
 
 
 # Bit Serial
+
 
 # Mini FAQ
 
