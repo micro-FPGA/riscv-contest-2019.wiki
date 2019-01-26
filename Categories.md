@@ -4,7 +4,7 @@
 | Embedded MCU/Open | | | |
 | Microcode/Open | | | |
 | Bit Serial | | | |
-
+| Retro-2018 | | | |
  
 
 
@@ -37,6 +37,8 @@ Notes:
 
 # Bit Serial
 
+# Retro 2018
+Here the rules as initially published for the soft CPU contest in 2018 should be applied. Some requirements are relaxed.
 
 # Mini FAQ
 
